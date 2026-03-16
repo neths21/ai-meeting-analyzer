@@ -1,0 +1,10 @@
+{
+    "meeting_id": 1,
+    "speaker_contribution": {
+        "Alice": 4.64,
+        "Bob": 90.33,
+        "Charlie": 5.03
+    },
+    "total_speakers": 3,
+    "total_words": 8197
+}

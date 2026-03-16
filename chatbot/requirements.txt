@@ -1,0 +1,6 @@
+flask
+sentence-transformers
+faiss-cpu
+transformers
+google-genai
+mysql-connector-python

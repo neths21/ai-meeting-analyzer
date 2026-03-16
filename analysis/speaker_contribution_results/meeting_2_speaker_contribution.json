@@ -1,0 +1,13 @@
+{
+    "meeting_id": 2,
+    "speaker_contribution": {
+        "Ravi": 21.73,
+        "Anil": 21.01,
+        "Karan": 20.35,
+        "Meera": 12.05,
+        "Priya": 12.78,
+        "Divya": 12.09
+    },
+    "total_speakers": 6,
+    "total_words": 8009
+}

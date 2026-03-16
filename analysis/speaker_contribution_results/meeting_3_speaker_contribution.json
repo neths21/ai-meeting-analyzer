@@ -1,0 +1,13 @@
+{
+    "meeting_id": 3,
+    "speaker_contribution": {
+        "Ananya": 15.12,
+        "Neha": 15.93,
+        "Pooja": 20.97,
+        "Vikram": 14.11,
+        "Arjun": 13.64,
+        "Ravi": 20.22
+    },
+    "total_speakers": 6,
+    "total_words": 5564
+}

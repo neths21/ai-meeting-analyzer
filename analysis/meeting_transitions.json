@@ -1,0 +1,92 @@
+[
+  {
+    "meeting_id": 1,
+    "meeting_title": "ai",
+    "transitions": [
+      {
+        "from_speaker": "Alice",
+        "to_speaker": "Bob",
+        "transition_smoothness": 1.0,
+        "sentiment": "Positive"
+      },
+      {
+        "from_speaker": "Bob",
+        "to_speaker": "Charlie",
+        "transition_smoothness": 0.3,
+        "sentiment": "Negative"
+      }
+    ]
+  },
+  {
+    "meeting_id": 2,
+    "meeting_title": "budgeting",
+    "transitions": [
+      {
+        "from_speaker": "Ravi",
+        "to_speaker": "Anil",
+        "transition_smoothness": 1.0,
+        "sentiment": "Positive"
+      },
+      {
+        "from_speaker": "Anil",
+        "to_speaker": "Karan",
+        "transition_smoothness": 0.66,
+        "sentiment": "Positive"
+      },
+      {
+        "from_speaker": "Karan",
+        "to_speaker": "Meera",
+        "transition_smoothness": 1.0,
+        "sentiment": "Positive"
+      },
+      {
+        "from_speaker": "Meera",
+        "to_speaker": "Priya",
+        "transition_smoothness": 1.0,
+        "sentiment": "Positive"
+      },
+      {
+        "from_speaker": "Priya",
+        "to_speaker": "Divya",
+        "transition_smoothness": 1.0,
+        "sentiment": "Positive"
+      }
+    ]
+  },
+  {
+    "meeting_id": 3,
+    "meeting_title": "marketing",
+    "transitions": [
+      {
+        "from_speaker": "Ananya",
+        "to_speaker": "Neha",
+        "transition_smoothness": 1.0,
+        "sentiment": "Positive"
+      },
+      {
+        "from_speaker": "Neha",
+        "to_speaker": "Pooja",
+        "transition_smoothness": 1.0,
+        "sentiment": "Positive"
+      },
+      {
+        "from_speaker": "Pooja",
+        "to_speaker": "Vikram",
+        "transition_smoothness": 1.0,
+        "sentiment": "Positive"
+      },
+      {
+        "from_speaker": "Vikram",
+        "to_speaker": "Arjun",
+        "transition_smoothness": 1.0,
+        "sentiment": "Positive"
+      },
+      {
+        "from_speaker": "Arjun",
+        "to_speaker": "Ravi",
+        "transition_smoothness": 1.0,
+        "sentiment": "Positive"
+      }
+    ]
+  }
+]
